@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.backends.legacy:build"
+
+[project]
+name = "shopping-ai"
+version = "1.0.0"
+description = "Optimal shopping price comparison across local and online stores"
+requires-python = ">=3.11"
+dependencies = [
+    "sqlalchemy>=2.0",
+    "psycopg2-binary>=2.9",
+    "alembic>=1.13",
+    "click>=8.1",
+    "rich>=13.0",
+    "requests>=2.31",
+    "beautifulsoup4>=4.12",
+    "lxml>=5.0",
+    "fake-useragent>=1.4",
+    "pulp>=2.8",
+    "python-dotenv>=1.0",
+    "tenacity>=8.2",
+]
+
+[project.scripts]
+shopping-ai = "shopping_ai.cli:cli"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["shopping_ai*"]

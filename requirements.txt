@@ -1,0 +1,23 @@
+# Core database
+sqlalchemy>=2.0
+psycopg2-binary>=2.9
+alembic>=1.13
+
+# CLI + display
+click>=8.1
+rich>=13.0
+
+# Web scraping
+requests>=2.31
+beautifulsoup4>=4.12
+lxml>=5.0
+fake-useragent>=1.4
+
+# Optimization (ILP strategy)
+pulp>=2.8
+
+# Config
+python-dotenv>=1.0
+
+# Utilities
+tenacity>=8.2
